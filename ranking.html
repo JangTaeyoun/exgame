@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>랭킹 - 미니게임 포털</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" style="text-decoration: none;">
+                <h1 class="logo">🎮 미니게임 포털</h1>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="ranking.html" class="active">랭킹</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h2>🏆 전체 랭킹</h2>
+            <p>최고 기록 보유자들을 확인해보세요</p>
+        </section>
+
+        <div class="ranking-container">
+            <!-- 숫자 맞추기 랭킹 -->
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="game-icon">🎯</div>
+                    <h3>숫자 맞추기</h3>
+                    <p>최소 시도 횟수</p>
+                </div>
+                <div class="ranking-list" id="numberRanking">
+                    <div class="no-data">아직 기록이 없습니다</div>
+                </div>
+                <a href="number-game.html" class="btn btn-small">게임 하러 가기</a>
+            </div>
+
+            <!-- 메모리 카드 랭킹 -->
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="game-icon">🃏</div>
+                    <h3>메모리 카드</h3>
+                    <p>최단 시간 기록</p>
+                </div>
+                <div class="ranking-list" id="memoryRanking">
+                    <div class="no-data">아직 기록이 없습니다</div>
+                </div>
+                <a href="memory-game.html" class="btn btn-small">게임 하러 가기</a>
+            </div>
+
+            <!-- 두더지 잡기 랭킹 -->
+            <div class="ranking-card">
+                <div class="ranking-header">
+                    <div class="game-icon">🔨</div>
+                    <h3>두더지 잡기</h3>
+                    <p>최고 점수</p>
+                </div>
+                <div class="ranking-list" id="moleRanking">
+                    <div class="no-data">아직 기록이 없습니다</div>
+                </div>
+                <a href="mole-game.html" class="btn btn-small">게임 하러 가기</a>
+            </div>
+        </div>
+
+        <div class="ranking-actions">
+            <button class="btn btn-secondary" id="clearRankings">모든 랭킹 초기화</button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2026 미니게임 포털. Made with TY2</p>
+        </div>
+    </footer>
+
+    <script src="ranking.js"></script>
+</body>
+</html>

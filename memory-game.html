@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>메모리 카드 게임</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" style="text-decoration: none;">
+                <h1 class="logo">🎮 미니게임 포털</h1>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="ranking.html">랭킹</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="game-container">
+            <div class="game-header">
+                <h2>🃏 메모리 카드 게임</h2>
+                <p>같은 카드를 찾아 모두 뒤집어보세요!</p>
+            </div>
+
+            <div class="game-info">
+                <div class="info-item">
+                    <div class="info-label">이동 횟수</div>
+                    <div class="info-value" id="moves">0</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">매칭 완료</div>
+                    <div class="info-value" id="matched">0 / 8</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">시간</div>
+                    <div class="info-value" id="time">0:00</div>
+                </div>
+            </div>
+
+            <div class="game-board">
+                <div class="memory-grid" id="memoryGrid"></div>
+                <div id="message"></div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" id="resetBtn">새 게임</button>
+                <a href="index.html" class="btn btn-secondary">게임 목록</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>2026 미니게임 포털. Made with TY2</p>
+        </div>
+    </footer>
+
+    <script src="memory-game.js"></script>
+</body>
+</html>

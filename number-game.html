@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>숫자 맞추기 게임</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" style="text-decoration: none;">
+                <h1 class="logo">🎮 미니게임 포털</h1>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="ranking.html">랭킹</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="game-container">
+            <div class="game-header">
+                <h2>🎯 숫자 맞추기</h2>
+                <p>1부터 100 사이의 숫자를 맞춰보세요!</p>
+            </div>
+
+            <div class="game-info">
+                <div class="info-item">
+                    <div class="info-label">시도 횟수</div>
+                    <div class="info-value" id="attempts">0</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">최고 기록</div>
+                    <div class="info-value" id="bestScore">-</div>
+                </div>
+            </div>
+
+            <div class="game-board">
+                <div class="input-group">
+                    <input type="number" id="guessInput" placeholder="숫자를 입력하세요 (1-100)" min="1" max="100">
+                    <button class="btn" id="guessBtn">확인</button>
+                </div>
+
+                <div id="message"></div>
+
+                <div id="history" style="margin-top: 2rem; text-align: center; color: #718096;">
+                    <p style="font-weight: 600; margin-bottom: 0.5rem;">이전 시도</p>
+                    <div id="historyList" style="display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center;"></div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-secondary" id="resetBtn">새 게임</button>
+                <a href="index.html" class="btn btn-secondary">게임 목록</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 미니게임 포털. Made with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="number-game.js"></script>
+</body>
+</html>

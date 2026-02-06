@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>두더지 잡기 게임</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" style="text-decoration: none;">
+                <h1 class="logo">🎮 미니게임 포털</h1>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">홈</a></li>
+                <li><a href="ranking.html">랭킹</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="game-container">
+            <div class="game-header">
+                <h2>🔨 두더지 잡기</h2>
+                <p>나타나는 두더지를 빠르게 잡아보세요!</p>
+            </div>
+
+            <div class="game-info">
+                <div class="info-item">
+                    <div class="info-label">점수</div>
+                    <div class="info-value" id="score">0</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">남은 시간</div>
+                    <div class="info-value" id="timeLeft">30</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">최고 점수</div>
+                    <div class="info-value" id="highScore">0</div>
+                </div>
+            </div>
+
+            <div class="game-board">
+                <div id="message"></div>
+                
+                <div class="mole-grid" id="moleGrid">
+                    <div class="mole-hole" data-index="0">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="1">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="2">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="3">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="4">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="5">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="6">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="7">
+                        <div class="mole">🐹</div>
+                    </div>
+                    <div class="mole-hole" data-index="8">
+                        <div class="mole">🐹</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn" id="startBtn">게임 시작</button>
+                <a href="index.html" class="btn btn-secondary">게임 목록</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 미니게임 포털. Made with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="mole-game.js"></script>
+</body>
+</html>
